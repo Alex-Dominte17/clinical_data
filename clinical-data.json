@@ -1,0 +1,312 @@
+{
+  "bodyLocations": [
+    {
+      "name": "Chest",
+      "symptoms": [
+        {
+          "name": "Chest Pain",
+          "rules": [
+            {
+              "condition": "Myocardial Infarction",
+              "specialty": "Cardiology",
+              "urgencyLevel": 4,
+              "pattern": [
+                "Today / Just started",
+                "Crushing / Heavy pressure",
+                "10/10 - Unbearable",
+                "Constant (It never stops)"
+              ],
+              "clinicalDescription": "Acute myocardial infarction characterized by sudden, severe, crushing chest pressure that is constant and unbearable.",
+              "patientUtterances": [
+                "My chest feels like an elephant is sitting on it.",
+                "I have this terrible crushing pain in my chest that started today and won't go away.",
+                "Sudden extreme chest tightness, I can't breathe.",
+                "I was walking to the store and suddenly my chest feels super tight like a heavy weight is on it. I am sweating and terrified.",
+                "I just woke up in the middle of the night and my chest is squeezing so hard. It feels like I am being crushed, please help.",
+                "It hurts so bad, my chest is so heavy, I don't know what's happening but the pain is a 10 out of 10 and I can't breathe."
+              ]
+            },
+            {
+              "condition": "Unstable Angina",
+              "specialty": "Cardiology",
+              "urgencyLevel": 3,
+              "pattern": [
+                "Today / Just started",
+                "Crushing / Heavy pressure",
+                "5/10 - Distracting",
+                "Intermittent (It comes and goes)"
+              ],
+              "clinicalDescription": "Unstable angina presenting as new-onset or worsening intermittent heavy chest pressure.",
+              "patientUtterances": [
+                "I've been having this heavy chest pressure today, it comes and goes.",
+                "My chest feels tight and it keeps happening on and off.",
+                "Distracting heavy pressure in my chest that started recently.",
+                "I was just doing some light chores around the house and noticed my chest gets really tight for a few minutes, then goes away.",
+                "It's a weird heavy feeling in the center of my chest that keeps coming back today. It's distracting me from work."
+              ]
+            },
+            {
+              "condition": "Stable Angina",
+              "specialty": "Cardiology",
+              "urgencyLevel": 2,
+              "pattern": [
+                "A month ago",
+                "Crushing / Heavy pressure",
+                "5/10 - Distracting",
+                "Intermittent (It comes and goes)"
+              ],
+              "clinicalDescription": "Stable angina presenting as chronic, intermittent heavy chest pressure, typically predictable.",
+              "patientUtterances": [
+                "For the last month, my chest gets tight on and off.",
+                "I keep getting this heavy chest pain occasionally for weeks now.",
+                "Intermittent chest pressure, not too severe but distracting.",
+                "Every time I walk up the stairs for the last month or so, I get this squeezing pressure in my chest, but it stops when I rest.",
+                "I've been noticing a heavy feeling in my chest during my morning walks lately, but it's not severe."
+              ]
+            },
+            {
+              "condition": "Mild Microvascular Ischemia",
+              "specialty": "Cardiology",
+              "urgencyLevel": 1,
+              "pattern": [
+                "Last week",
+                "Dull ache",
+                "Mild discomfort",
+                "Intermittent (It comes and goes)"
+              ],
+              "clinicalDescription": "Mild, chronic dull ache or discomfort in the chest, typically associated with mild exertion rather than muscular movement.",
+              "patientUtterances": [
+                "When I take a brisk walk, I notice a mild dull ache deep in my chest.",
+                "I get this slight, annoying ache in my chest occasionally, especially if I exert myself a bit, but it goes away.",
+                "My chest has been aching a bit since last week when I carry groceries.",
+                "It's just a dull ache in my chest occasionally over the past few days, not sharp at all.",
+                "There is a slight ache in my chest area that I've noticed off and on since last week."
+              ]
+            },
+            {
+              "condition": "Gastroesophageal Reflux Disease (GERD)",
+              "specialty": "Gastroenterology",
+              "urgencyLevel": 2,
+              "pattern": [
+                "A month ago",
+                "Burning sensation",
+                "5/10 - Distracting",
+                "Intermittent (It comes and goes)"
+              ],
+              "clinicalDescription": "Acid reflux causing a distracting burning sensation in the chest and throat, often triggered by food or lying down.",
+              "patientUtterances": [
+                "I have terrible heartburn and burning chest pressure after eating spicy tacos.",
+                "Burning acid feeling rising up my throat and behind my chest after lying flat.",
+                "Sour regurgitation in the back of my mouth with burning chest irritation.",
+                "My chest burns really badly after I eat heavy meals.",
+                "I get this distracting burning pain right behind my breastbone at night."
+              ]
+            },
+            {
+              "condition": "Musculoskeletal Chest Wall Pain",
+              "specialty": "Orthopedics",
+              "urgencyLevel": 1,
+              "pattern": [
+                "Last week",
+                "Sharp / Stabbing",
+                "Mild discomfort",
+                "Intermittent (It comes and goes)"
+              ],
+              "clinicalDescription": "Localized, reproducible chest wall pain caused by muscular strain, typically worse with movement or deep breathing.",
+              "patientUtterances": [
+                "My chest muscle is sore from bench pressing yesterday.",
+                "I pulled a pectoral muscle moving heavy furniture, it's tender when I press on it.",
+                "Sharp chest pain that only stabs when I take a deep breath or twist my torso.",
+                "Sore sternum joint that pops and clicks when I stretch my arms backward.",
+                "Localized soreness on my left chest wall where I bumped into a door frame."
+              ]
+            },
+            {
+              "condition": "Panic Attack",
+              "specialty": "General Practice",
+              "urgencyLevel": 3,
+              "pattern": [
+                "Today / Just started",
+                "Palpitations / Fluttering",
+                "10/10 - Unbearable",
+                "Intermittent (It comes and goes)"
+              ],
+              "clinicalDescription": "Acute episode of intense anxiety accompanied by physical symptoms like chest fluttering, rapid breathing, and tingling.",
+              "patientUtterances": [
+                "Sudden chest flutter while studying for exams, hands tingling from hyperventilating.",
+                "I drank three energy drinks and now my heart is fluttering with jittery anxiety.",
+                "Tight throat and chest sensation accompanied by hot flashes during a panic attack.",
+                "My heart feels like it skipped a beat during a scary video game jump scare.",
+                "I am having an anxiety attack and my chest feels weird and fluttery."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Head",
+      "symptoms": [
+        {
+          "name": "Headache",
+          "rules": [
+            {
+              "condition": "Brain Aneurysm",
+              "specialty": "Neurology",
+              "urgencyLevel": 4,
+              "pattern": [
+                "Today / Just started",
+                "Sharp / Stabbing",
+                "10/10 - Unbearable",
+                "Constant (It never stops)"
+              ],
+              "clinicalDescription": "Sudden onset of a severe, sharp, constant 'thunderclap' headache.",
+              "patientUtterances": [
+                "The worst headache of my life just hit me suddenly.",
+                "Unbearable stabbing pain in my head that won't stop.",
+                "My head is killing me, it's a 10 out of 10 sharp pain right now.",
+                "I was just sitting at my desk and out of nowhere I got hit with a thunderclap in my head. It is stabbing and I am dizzy.",
+                "This is a 10 out of 10 headache, it started 5 minutes ago and feels like my head is going to explode.",
+                "Sharp, sudden pain in my skull, it's unbearable and constant."
+              ]
+            },
+            {
+              "condition": "Migraine",
+              "specialty": "Neurology",
+              "urgencyLevel": 2,
+              "pattern": [
+                "Today / Just started",
+                "Throbbing",
+                "10/10 - Unbearable",
+                "Intermittent (It comes and goes)"
+              ],
+              "clinicalDescription": "Severe throbbing headache that comes and goes, often with other sensory symptoms.",
+              "patientUtterances": [
+                "My head is throbbing so badly, it comes in waves.",
+                "Terrible pounding headache today, I can't stand it.",
+                "Severe throbbing pain in my head that started recently.",
+                "The lights are hurting my eyes and my head is pounding on one side. It throbs really bad and then backs off a bit.",
+                "I started getting these terrible throbbing waves of pain in my head today, it's making me nauseous."
+              ]
+            },
+            {
+              "condition": "Tension Headache",
+              "specialty": "General Practice",
+              "urgencyLevel": 1,
+              "pattern": [
+                "Last week",
+                "Dull ache",
+                "5/10 - Distracting",
+                "Constant (It never stops)"
+              ],
+              "clinicalDescription": "Chronic, constant dull aching pain in the head, moderately distracting.",
+              "patientUtterances": [
+                "I've had this constant dull ache in my head all week.",
+                "Distracting headache that just won't quit for days.",
+                "My head just aches all the time lately, it's annoying but I can manage.",
+                "It's been a really stressful week and I feel like there's a tight band wrapped around my forehead constantly.",
+                "Just a dull, annoying ache in my head that's been there for days. It doesn't throb, it just sits there."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Abdomen",
+      "symptoms": [
+        {
+          "name": "Abdominal Pain",
+          "rules": [
+            {
+              "condition": "Appendicitis",
+              "specialty": "General Surgery",
+              "urgencyLevel": 4,
+              "pattern": [
+                "Today / Just started",
+                "Sharp / Stabbing",
+                "10/10 - Unbearable",
+                "Constant (It never stops)"
+              ],
+              "clinicalDescription": "Acute, severe, stabbing abdominal pain that is constant and unbearable.",
+              "patientUtterances": [
+                "My stomach hurts so much, it's a sharp pain that won't stop.",
+                "Unbearable stabbing pain in my belly right now.",
+                "I have an extreme, constant sharp pain in my abdomen.",
+                "I was eating dinner and suddenly got this horrible sharp stabbing pain in the lower right side of my stomach. I can't even stand up straight.",
+                "Help, I have an extreme sharp pain in my abdomen that just started out of nowhere. It's a 10/10, feels like someone is stabbing me."
+              ]
+            },
+            {
+              "condition": "Peptic Ulcer",
+              "specialty": "Gastroenterology",
+              "urgencyLevel": 2,
+              "pattern": [
+                "A month ago",
+                "Burning sensation",
+                "5/10 - Distracting",
+                "Intermittent (It comes and goes)"
+              ],
+              "clinicalDescription": "Chronic, intermittent burning pain in the abdomen, typically moderately severe.",
+              "patientUtterances": [
+                "My stomach has been burning on and off for weeks.",
+                "I get this distracting burning pain in my belly sometimes.",
+                "A month of intermittent burning feeling in my stomach.",
+                "Every time I eat a big meal lately, I get this burning pain in my stomach a few hours later. It's been happening for a month.",
+                "There is a gnawing, burning sensation in my stomach that comes and goes, sometimes waking me up at night."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Joints / Legs",
+      "symptoms": [
+        {
+          "name": "Knee Pain",
+          "rules": [
+            {
+              "condition": "Meniscus Tear",
+              "specialty": "Orthopedics",
+              "urgencyLevel": 2,
+              "pattern": [
+                "Today / Just started",
+                "Sharp / Stabbing",
+                "5/10 - Distracting",
+                "Intermittent (It comes and goes)"
+              ],
+              "clinicalDescription": "Acute, sharp, intermittent knee pain typically following an injury or sudden movement.",
+              "patientUtterances": [
+                "I hurt my knee today and it has a sharp pain when I move.",
+                "Stabbing pain in my knee that comes and goes since earlier.",
+                "My knee is hurting badly, sharp pain intermittently.",
+                "I was playing basketball and twisted my leg, now every time I bend my knee I get a sharp, catching pain.",
+                "My knee keeps locking up and sending a sharp pain through my leg when I try to walk on it today."
+              ]
+            },
+            {
+              "condition": "Osteoarthritis",
+              "specialty": "Rheumatology",
+              "urgencyLevel": 1,
+              "pattern": [
+                "A month ago",
+                "Dull ache",
+                "Mild discomfort",
+                "Constant (It never stops)"
+              ],
+              "clinicalDescription": "Chronic, constant dull ache and mild discomfort in the knee joint.",
+              "patientUtterances": [
+                "My knee has been aching constantly for a month now.",
+                "Just a mild, dull pain in my knee that never really goes away.",
+                "Chronic aching in my leg joints for weeks.",
+                "When I wake up in the morning my knees are so stiff. It's a constant dull ache that I've been dealing with for months.",
+                "My knee just has this constant, deep ache. It's not a sharp pain, just a mild annoyance that's always there."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
